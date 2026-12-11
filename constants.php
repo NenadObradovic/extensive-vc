@@ -5,7 +5,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'EXTENSIVE_VC_VERSION' ) ) {
-	define( 'EXTENSIVE_VC_VERSION', '2.2' );
+	define( 'EXTENSIVE_VC_VERSION', '2.2.1' );
 }
 
 if ( ! defined( 'EXTENSIVE_VC_ABS_PATH' ) ) {

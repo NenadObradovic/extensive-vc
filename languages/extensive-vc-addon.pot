@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: extensive-vc.php
-msgid "http://wprealize.com/"
+msgid "https://wprealize.com/extensive-vc-addons/"
 msgstr ""
 
 #. Description of the plugin
@@ -36,7 +36,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: extensive-vc.php
-msgid "http://wprealize.com/introduced/"
+msgid "https://wprealize.com/extensive-vc-addons/introduced/"
 msgstr ""
 
 #: extensive-vc.php:210

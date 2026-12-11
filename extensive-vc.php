@@ -1,10 +1,10 @@
 <?php
 /*
 Plugin Name: Extensive VC Addons for WPBakery Page Builder
-Plugin URI: http://wprealize.com/
+Plugin URI: https://wprealize.com/extensive-vc-addons/
 Author: Nenad Obradovic
-Author URI: http://wprealize.com/introduced/
-Version: 2.2
+Author URI: https://wprealize.com/extensive-vc-addons/introduced/
+Version: 2.2.1
 Requires at least: 6.0
 Requires PHP: 8.2
 WC requires at least: 8.0
