@@ -148,6 +148,7 @@ My plugin it is extension for WPBakery page builder so you must first install/ac
 - Fixed Process 2 background image not found (404 error) when styles are loaded only for used elements
 - Fixed Predefined Style option overriding name, position and text styles of Team Member element
 - Fixed Lightbox previous, next, close and loading images not found (404 error)
+- Fixed PHP warning and empty links in Image Gallery element when there are fewer custom links than images
 
 2.1
 - Added Team Member element with social icons

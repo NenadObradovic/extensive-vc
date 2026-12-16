@@ -15,10 +15,15 @@ wp_enqueue_script( 'lightbox' );
 	<?php do_action( 'extensive_vc_action_image_gallery_before_content', $params ); ?>
 	<div class="evc-ig-wrapper evc-element-wrapper">
 		<?php foreach ( $images as $image ) { ?>
+			<?php
+			// Custom link is set by image position, images without link are not linked
+			$evc_custom_link = 'lightbox' !== $image_behavior && ! empty( $custom_links[ $i ] ) ? $custom_links[ $i ] : '';
+			$i++;
+			?>
 			<div class="evc-ig-image-item evc-element-item">
 				<div class="evc-ig-image <?php echo esc_attr( $image_classes ); ?>">
-					<?php if ( ! empty( $custom_links ) && $image_behavior !== 'lightbox' ) { ?>
-						<a class="evc-ig-custom-link" href="<?php echo esc_url( $custom_links[ $i ++ ] ); ?>" target="<?php echo esc_attr( $custom_link_target ); ?>" title="<?php echo esc_attr( $image['title'] ); ?>">
+					<?php if ( ! empty( $evc_custom_link ) ) { ?>
+						<a class="evc-ig-custom-link" href="<?php echo esc_url( $evc_custom_link ); ?>" target="<?php echo esc_attr( $custom_link_target ); ?>" title="<?php echo esc_attr( $image['title'] ); ?>">
 					<?php } ?>
 					
 					<?php if ( $image_behavior === 'lightbox' ) { ?>
@@ -33,7 +38,7 @@ wp_enqueue_script( 'lightbox' );
 						}
 					?>
 					
-					<?php if ( ! empty( $custom_links ) || $image_behavior === 'lightbox' ) { ?>
+					<?php if ( ! empty( $evc_custom_link ) || $image_behavior === 'lightbox' ) { ?>
 						</a>
 					<?php } ?>
 				</div>

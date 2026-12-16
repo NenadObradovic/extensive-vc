@@ -137,6 +137,7 @@ You can find all instructions about plugin and all shortcodes in website <a href
 - Fixed Process 2 background image not found (404 error) when styles are loaded only for used elements <br />
 - Fixed Predefined Style option overriding name, position and text styles of Team Member element <br />
 - Fixed Lightbox previous, next, close and loading images not found (404 error) <br />
+- Fixed PHP warning and empty links in Image Gallery element when there are fewer custom links than images <br />
 
 <h5>2.1</h5>
 - Added Team Member element with social icons <br />
